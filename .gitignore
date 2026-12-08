@@ -181,3 +181,6 @@ cython_debug/
 .cursorindexingignore
 .streamlit/secrets.toml
 *.csv
+
+.streamlit/secrets.toml
+*.csv
